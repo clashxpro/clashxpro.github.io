@@ -1,4 +1,4 @@
-# ClashX Pro节点订阅每天更新20M/S免费节点订阅链接  更新时间 2026-12-17 10:06:40
+# ClashX Pro节点订阅每天更新21.4M/S免费节点订阅链接  更新时间 2026-12-24 09:53:30
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://clashxpro.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://clashxpro.github.io/uploads/2026/12/0-20261217.yaml
-- https://clashxpro.github.io/uploads/2026/12/1-20261217.yaml
-- https://clashxpro.github.io/uploads/2026/12/2-20261217.yaml
-- https://clashxpro.github.io/uploads/2026/12/3-20261217.yaml
-- https://clashxpro.github.io/uploads/2026/12/4-20261217.yaml
+- https://clashxpro.github.io/uploads/2026/12/0-20261224.yaml
+- https://clashxpro.github.io/uploads/2026/12/1-20261224.yaml
+- https://clashxpro.github.io/uploads/2026/12/2-20261224.yaml
+- https://clashxpro.github.io/uploads/2026/12/3-20261224.yaml
+- https://clashxpro.github.io/uploads/2026/12/4-20261224.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://clashxpro.github.io/uploads/2026/12/0-20261217.txt
-- https://clashxpro.github.io/uploads/2026/12/1-20261217.txt
-- https://clashxpro.github.io/uploads/2026/12/2-20261217.txt
-- https://clashxpro.github.io/uploads/2026/12/3-20261217.txt
-- https://clashxpro.github.io/uploads/2026/12/4-20261217.txt
+- https://clashxpro.github.io/uploads/2026/12/0-20261224.txt
+- https://clashxpro.github.io/uploads/2026/12/1-20261224.txt
+- https://clashxpro.github.io/uploads/2026/12/2-20261224.txt
+- https://clashxpro.github.io/uploads/2026/12/3-20261224.txt
+- https://clashxpro.github.io/uploads/2026/12/4-20261224.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://clashxpro.github.io/uploads/2026/12/20261217.json
+- https://clashxpro.github.io/uploads/2026/12/20261224.json
 
 ## 更多Clash节点订阅 ：
 
